@@ -1,0 +1,26 @@
+1. Backend y Microservicios
+Java
+Quarkus
+Hibernate ORM con Panache
+MicroProfile REST Client
+2. Persistencia, Migraciones y Caché en Memoria
+PostgreSQL
+Flyway
+Redis
+3. Mensajería Asincrónica
+Apache Kafka
+4. API Gateway, Seguridad e Identidad
+Traefik
+5. Contenedores e Infraestructura
+Docker & Docker Compose
+6. Observabilidad y Monitoreo en Tiempo Real
+Micrometer
+Prometheus
+Grafana
+7. Pruebas de Carga, Automatización y Análisis Estadístico
+Apache JMeter
+8. Frontend Web
+Node
+Vue 3
+Vue Router
+Nginx Alpine
